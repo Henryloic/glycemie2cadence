@@ -14,10 +14,10 @@ la vitesse à Zwift ; le périphérique **GLUCOSE POD** fournit la cadence.
 
 > **Important — sécurité des identifiants**
 >
-> `src/main.cpp` contient uniquement des valeurs de remplacement pour les
-> identifiants. Saisissez vos identifiants uniquement dans votre copie locale
-> et ne poussez jamais ces modifications sur GitHub. Si d'anciens identifiants
-> ont déjà été publiés, renouvelez-les.
+> Les identifiants Wi-Fi et LibreLinkUp sont actuellement définis directement
+> dans `src/main.cpp`. Ne publiez pas ces valeurs sur GitHub. Avant de rendre
+> le dépôt public, remplacez-les par des secrets locaux non suivis par Git et
+> renouvelez tout identifiant qui aurait déjà été publié.
 
 > **Avertissement santé**
 >
@@ -53,14 +53,13 @@ la vitesse à Zwift ; le périphérique **GLUCOSE POD** fournit la cadence.
    - ArduinoJson
    - U8g2 (déclarée dans la configuration du projet)
 
-3. Dans votre copie locale de `src/main.cpp`, remplacez les valeurs de
-   remplacement par vos propres paramètres :
+3. Configurez les identifiants et le compte dans `src/main.cpp` :
    - `WIFI_SSID` et `WIFI_PASSWORD` : réseau Wi-Fi ;
    - `LIBRE_EMAIL` et `LIBRE_PASSWORD` : compte LibreLinkUp.
 
-   **Ne poussez jamais vos identifiants dans le dépôt.** Ces paramètres sont
-   lus directement depuis le code source ; ne commitez pas les modifications
-   locales qui les contiennent.
+   **Ne poussez jamais ces valeurs dans le dépôt.** La configuration actuelle
+   les lit depuis le code source ; préparez une configuration locale exclue de
+   Git avant toute publication.
 
 4. Branchez la carte en USB. Dans PlatformIO, sélectionnez l'environnement
    `esp32-c3-devkitm-1`. Si le port série n'est pas détecté, installez le pilote
