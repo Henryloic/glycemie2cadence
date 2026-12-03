@@ -3,6 +3,8 @@
 Ce projet transforme la dernière mesure de glucose disponible dans
 LibreLinkUp en valeur de cadence Bluetooth pour Zwift.
 
+![prototype](photos/strava_courbes.png)
+
 ```text
 LibreLinkUp -- Wi-Fi/HTTPS --> ESP32-C3 -- Bluetooth LE --> Zwift
                                                         cadence = glucose
@@ -36,6 +38,8 @@ la vitesse à Zwift ; le périphérique **GLUCOSE POD** fournit la cadence.
 - Un réseau Wi-Fi avec accès à Internet.
 - Un compte LibreLinkUp autorisé à consulter les mesures du capteur.
 - Zwift sur un appareil prenant en charge les capteurs Bluetooth LE.
+
+![prototype](photos/20261202_182713.jpg)
 
 ## Installation et configuration
 
